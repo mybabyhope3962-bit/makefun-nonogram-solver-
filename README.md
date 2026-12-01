@@ -1,1 +1,1 @@
-# makefun-nonogram-solver-
+# makefun-nonogram-solver
